@@ -30,7 +30,7 @@ I'm passionate about Data Analytics and Web Development. I enjoy working with da
 
 - ### Excel Sales Dashboard
 
-[View Excel Project](https://github.com/shyam-1407/data-analytics-projects/tree/main/excel-sales-dashboard)
+[View Excel Project on GitHub](https://github.com/shyam-1407/data-analytics-projects/tree/main/excel-sales-dashboard)
 
 - Data Cleaning
 - PivotTables
