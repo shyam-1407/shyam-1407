@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Shyam Sunder 👋
 
-<!--
-**shyam-1407/shyam-1407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python Developer | Full-Stack Web Development Learner
 
-Here are some ideas to get you started:
+I'm passionate about Data Analytics and Web Development. I enjoy working with data, finding insights, and building projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Education
+- MCA – Avanthi PG College, Dilshuknagar
+- Completed: August 2026
+
+## 💻 Technical Skills
+
+- **Programming:** Python, SQL
+- **Data Analytics:** Pandas, NumPy, Matplotlib
+- **Visualization:** Power BI
+- **Spreadsheets:** Microsoft Excel
+- **Web Development:** HTML, CSS, JavaScript
+
+## 📊 My Projects
+
+### Python Sales Data Analysis
+- Data Cleaning
+- Exploratory Data Analysis
+- Monthly Revenue Analysis
+- Payment and Regional Analysis
+- Statistical Analysis
+
+### Technologies
+Python, Pandas, NumPy, Matplotlib
+
+## 🎯 Career Goal
+Aspiring to become a Data Analyst and build a successful career in an MNC.
+
+## 📚 Currently Learning
+- Advanced Data Analytics
+- Power BI
+- Full-Stack Web Development
+
+## 🤝 Connect With Me
+- GitHub: https://github.com/shyam-1407
+
+---
+⭐ Thanks for visiting my profile!
