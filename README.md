@@ -28,6 +28,16 @@ I'm passionate about Data Analytics and Web Development. I enjoy working with da
 - Payment and Regional Analysis
 - Statistical Analysis
 
+- ### Excel Sales Dashboard
+
+[View Excel Project](https://github.com/shyam-1407/data-analytics-projects/tree/main/excel-sales-dashboard)
+
+- Data Cleaning
+- PivotTables
+- KPI Cards
+- Interactive Slicers
+- Sales Dashboard
+
 ### Technologies
 Python, Pandas, NumPy, Matplotlib
 
