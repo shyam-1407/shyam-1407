@@ -19,6 +19,9 @@ I'm passionate about Data Analytics and Web Development. I enjoy working with da
 ## 📊 My Projects
 
 ### Python Sales Data Analysis
+
+[View Project on GitHub](https://github.com/shyam-1407/data-analytics-projects)
+
 - Data Cleaning
 - Exploratory Data Analysis
 - Monthly Revenue Analysis
