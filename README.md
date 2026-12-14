@@ -14,7 +14,6 @@ I'm passionate about Data Analytics and Web Development. I enjoy working with da
 - **Data Analytics:** Pandas, NumPy, Matplotlib
 - **Visualization:** Power BI
 - **Spreadsheets:** Microsoft Excel
-- **Web Development:** HTML, CSS, JavaScript
 
 ## 📊 My Projects
 
