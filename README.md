@@ -1,6 +1,6 @@
 # Hi, I'm Shyam Sunder 👋
 
-### Aspiring Data Analyst | Python Developer | Full-Stack Web Development Learner
+### Aspiring Data Analyst | Python Developer
 
 I'm passionate about Data Analytics and Web Development. I enjoy working with data, finding insights, and building projects.
 
