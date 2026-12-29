@@ -16,6 +16,12 @@ I'm passionate about Data Analytics and Web Development. I enjoy working with da
 - **Spreadsheets:** Microsoft Excel
 
 ## 📊 My Projects
+**Indian E-commerce Sales Analysis** | Python, Pandas, Matplotlib | GitHub
+
+- Analyzed 2,000 e-commerce sales records to evaluate revenue, profitability, customer returns and delivery performance.
+- Calculated key business KPIs, identifying ₹62.57 lakh in total revenue and a 19.48% profit margin.
+- Created 8 visualizations to identify sales trends, top-performing products and regional performance.
+- Identified Fashion as the category with the highest return rate and recommended investigating return reasons.
 
 ### Python Sales Data Analysis
 
